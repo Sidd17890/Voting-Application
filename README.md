@@ -35,22 +35,14 @@ This project demonstrates concepts of authentication, database integration, vali
 
 🛠️ Technologies Used
 
-Frontend: HTML, CSS
+Frontend: Tkinter
 
-Backend: Java (Swing / Servlets – depending on your implementation)
+Backend: Python
 
 Database: MySQL
 
-IDE: (Add your IDE name here – e.g., IntelliJ / Eclipse / NetBeans)
+IDE: Python IDLE
 
-🗂️ Project Structure
-Online-Voting-System/
-│
-├── src/                # Java source files
-├── database/           # SQL scripts
-├── assets/             # Images / UI resources
-├── README.md
-└── .gitignore
 ⚙️ Installation & Setup
 1️⃣ Clone the Repository
 git clone https://github.com/your-username/your-repo-name.git
@@ -100,7 +92,7 @@ Blockchain-based vote security
 
 👨‍💻 Author
 
-Siddharth Pal
+Siddharth 
 BCA Student | Aspiring Software Developer
 
 📜 License
